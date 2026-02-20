@@ -38,3 +38,12 @@ def set_link(name: str, url: str) -> None:
 
 def list_links() -> dict[str, str]:
     return load()
+
+
+def delete_link(name: str) -> bool:
+    links = load()
+    if name not in links:
+        return False
+    del links[name]
+    save(links)
+    return True
