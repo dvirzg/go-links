@@ -1,0 +1,14 @@
+[project]
+name = "golinks"
+version = "0.1.0"
+description = "Local go/slash links - redirect server and CLI"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+golinks = "golinks.main:main"
+
+[tool.uv]
+package = true
+dev-dependencies = []
